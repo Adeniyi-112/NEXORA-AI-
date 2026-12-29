@@ -1,35 +1,33 @@
 # NEXORA AI
 **Intelligence Without Limits**
 
-NEXORA AI is a custom AI platform project with a distinctive dark workspace interface.
+NEXORA AI is a custom AI workspace with separate pages and a server-side AI gateway.
 
-## Separate project files
-
-- `index.html` — Overview dashboard
-- `chat.html` — AI conversation workspace
-- `studio.html` — Creative Studio
-- `research.html` — Research Desk
-- `model-lab.html` — Assistant identity and model configuration
+## Files
+- `index.html` — Overview
+- `chat.html` — AI chat
+- `studio.html` — Creative Studio (provider integration pending)
+- `research.html` — Research Desk (provider integration pending)
+- `model-lab.html` — Assistant identity settings
 - `settings.html` — Workspace preferences
-- `assets/css/style.css` — Shared design system and responsive styles
-- `assets/js/app.js` — Shared interface interactions
+- `assets/css/style.css` — Shared styles
+- `assets/js/app.js` — Browser interactions and chat client
+- `api/chat.js` — Server-side, provider-compatible chat gateway
 
-Each page is a separate HTML file. Styling and browser interactions are kept in their own shared CSS and JavaScript files.
+## AI provider configuration
+The backend uses an OpenAI-compatible Chat Completions API. It does not hard-code a provider. Before choosing one, check that provider's current terms permit the intended audience and use case.
 
-## Current status
+Set these as encrypted Vercel environment variables (never in frontend files or GitHub):
+- `NEXORA_AI_BASE_URL` — provider API base URL, e.g. its documented HTTPS API root
+- `NEXORA_AI_API_KEY` — private API key
+- `NEXORA_AI_MODEL` — exact model identifier supported by the provider
 
-This is a frontend foundation. The AI model, media generation, live web research, accounts, cloud memory and database are not connected yet. The interface does not pretend that unavailable AI services are working.
+After setting variables for Production, Preview and Development as needed, redeploy the project. The API expects a compatible `POST /chat/completions` endpoint.
 
-## Deployment
-
-Deploy the repository root as a static site on Vercel. The entry page is `index.html`.
-
-## Next development phases
-
-1. Add a secure server-side AI endpoint and connect a model provider.
-2. Add accounts and persistent chat history.
-3. Add image and video generation providers.
-4. Add live research and source citations.
-5. Add privacy, usage and account controls.
+## Privacy and current limits
+- API keys remain on the server.
+- Chat history currently exists only in the active browser session and is not saved to a database.
+- Add provider-specific safety, age, privacy and rate-limit checks before public launch.
+- Creative generation and live web research are not connected by this chat endpoint.
 
 Never commit API keys, passwords or private tokens to this repository.
