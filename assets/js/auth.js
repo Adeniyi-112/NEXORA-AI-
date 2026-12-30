@@ -1,5 +1,5 @@
 /* NEXORA AI — Auth0 browser authentication. Public client ID only; never put a client secret here. */
-const AUTH0_DOMAIN = "C5vlIM6ocONrdmxZCCvvrSekkvnru2qNdev-ao7zmn2sib8rpjqy.us.auth0.com";
+const AUTH0_DOMAIN = "dev-ao7zmn2sib8rpjqy.us.auth0.com";
 const AUTH0_CLIENT_ID = "C5vlIM6ocONrdmxZCCvvrSekkvnru2qN";
 const AUTH0_REDIRECT_URI = window.location.origin + "/login.html";
 let nexoraAuth0;
