@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d1c"><meta name="description" content="Sign in to your NEXORA AI workspace.">
+<title>Sign in — NEXORA AI</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="https://cdn.auth0.com/js/auth0-spa-js/2.1/auth0-spa-js.production.js" defer></script>
+<script src="assets/js/auth.js" defer></script>
+</head>
+<body class="auth-page">
+<main class="auth-wrap">
+<a class="brand auth-brand" href="index.html"><span class="brand-mark">N</span><span>NEXORA <small>AI</small></span></a>
+<section class="auth-card">
+<div class="eyebrow">YOUR INTELLIGENT WORKSPACE</div>
+<div class="auth-symbol">N</div>
+<h1>Welcome <span class="gradient-text">back.</span></h1>
+<p class="muted auth-subtitle">Sign in to continue to your NEXORA AI workspace.</p>
+<div id="signInPanel">
+<div class="auth-providers">
+<button class="auth-provider" type="button" data-auth0-connection="google-oauth2"><span class="provider-icon google-icon">G</span>Continue with Google</button>
+<button class="auth-provider" type="button" data-auth0-connection="discord"><span class="provider-icon discord-icon">◈</span>Continue with Discord</button>
+<button class="auth-provider" type="button" data-auth0-connection="facebook"><span class="provider-icon facebook-icon">f</span>Continue with Facebook</button>
+<button class="auth-provider" type="button" data-auth0-connection="twitter"><span class="provider-icon x-icon">𝕏</span>Continue with X</button>
+</div>
+<p class="auth-terms">By continuing, you agree to use NEXORA responsibly. Provider availability depends on the connections enabled in Auth0.</p>
+</div>
+<div id="signedInPanel" hidden class="signed-in-panel">
+<h2>You're signed in</h2><p id="signedInName" class="muted">Your account</p>
+<a class="primary-btn auth-continue" href="index.html">Continue to NEXORA <span>→</span></a>
+<button class="auth-logout" id="logoutButton" type="button">Sign out</button>
+</div>
+<p class="auth-status" id="authStatus" role="status" aria-live="polite">Connecting securely…</p>
+<a class="auth-back" href="index.html">← Back to NEXORA</a>
+</section>
+<footer>© 2026 NEXORA AI <span>INTELLIGENCE WITHOUT LIMITS</span></footer>
+</main>
+</body>
+</html>
